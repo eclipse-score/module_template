@@ -682,5 +682,9 @@
   {
     "version": "pr-271",
     "url": "https://eclipse-score.github.io/module_template/pr-271/"
+  },
+  {
+    "version": "pr-272",
+    "url": "https://eclipse-score.github.io/module_template/pr-272/"
   }
 ]
