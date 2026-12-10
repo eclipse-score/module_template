@@ -1,7 +1,8 @@
 [
   {
     "version": "main",
-    "url": "https://eclipse-score.github.io/module_template/main/"
+    "url": "https://eclipse-score.github.io/module_template/main/",
+    "name": "main (5f75bbc)"
   },
   {
     "version": "pr-39",
