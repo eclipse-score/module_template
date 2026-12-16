@@ -696,5 +696,10 @@
     "version": "pr-274",
     "url": "https://eclipse-score.github.io/module_template/pr-274/",
     "name": "pr-274 (16240b8)"
+  },
+  {
+    "version": "pr-275",
+    "url": "https://eclipse-score.github.io/module_template/pr-275/",
+    "name": "pr-275 (29fd34d)"
   }
 ]
