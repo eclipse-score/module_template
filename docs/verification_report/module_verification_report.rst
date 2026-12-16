@@ -113,9 +113,9 @@ Verification Report
               - List of components (ASIL rated) linked to inspection checklist and verdict (derived from PR
                 export)
 
-       **5. Software component qualification verification report**
+       **5. Software component qualification report**
               - Contains the needed verification results if for some components a qualification of pre-developed
-                SW is performed.
+                SW is performed. Content is as planned in module safety plan and may be already covered by other chapters.
 
        **6. Test results**
               - Test result per test case with status passed/failed/not_run
